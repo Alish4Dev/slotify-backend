@@ -1,0 +1,87 @@
+Section,Subject,Subject_Code,Is_Lab,Assigned_Day,Assigned_Start,Assigned_End,Assigned_Teacher,Missing_Resources,Weekly_Lectures,Weekly_Labs
+1E1,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+1E2,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+1E3,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+1E4,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+1E5,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+1E6,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+1E7,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+1E8,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+2E1,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+2E2,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+2E3,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+2E4,Chemistry,Chem,No,,,,,"Timeslot, Room, Teacher",4,2
+2E4,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+2E5,Chemistry,Chem,No,,,,,"Timeslot, Room, Teacher",4,2
+2E5,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+2E6,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+2E7,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+2E8,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+1M1,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+1M2,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+1M3,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+1M4,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+1M5,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+1M6,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+1M7,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+1M7,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+2M1,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+2M2,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+2M3,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+2M6,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+2C1,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+2C2,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+2C3,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+2C4,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+2C5,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+2C6,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+2C7,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+2C8,Physics,Phy,No,,,,,"Timeslot, Room, Teacher",4,2
+1H1A,Psychology,Psyc,No,,,,,"Timeslot, Room, Teacher",5,0
+1H1A,History,Hist,No,,,,,"Timeslot, Room, Teacher",5,0
+1H1B,Civics,Cvs,No,,,,,"Timeslot, Room, Teacher",4,0
+1H1B,Civics,Cvs,No,,,,,"Timeslot, Room, Teacher",4,0
+1H1B,Civics,Cvs,No,,,,,"Timeslot, Room, Teacher",4,0
+1H1B,Civics,Cvs,No,,,,,"Timeslot, Room, Teacher",4,0
+1H3A,Urdu Elective,Urdu El.,No,,,,,"Timeslot, Room, Teacher",4,0
+1H3B,Statistics,Stat,No,,,,,"Timeslot, Room, Teacher",6,0
+1H3B,Statistics,Stat,No,,,,,"Timeslot, Room, Teacher",6,0
+1H3B,Psychology,Psyc,No,,,,,"Timeslot, Room, Teacher",5,0
+1H4B,Physical Education,HPED,No,,,,,"Timeslot, Room, Teacher",4,0
+1H4B,Physical Education,HPED,No,,,,,"Timeslot, Room, Teacher",4,0
+1H4B,Physical Education,HPED,No,,,,,"Timeslot, Room, Teacher",4,0
+1H4B,Physical Education,HPED,No,,,,,"Timeslot, Room, Teacher",4,0
+1H7B,Sociology,Socl,No,,,,,"Timeslot, Room, Teacher",3,0
+1H7B,Sociology,Socl,No,,,,,"Timeslot, Room, Teacher",3,0
+2H1A,Psychology,Psyc,No,,,,,"Timeslot, Room, Teacher",5,0
+2H1A,Psychology,Psyc,No,,,,,"Timeslot, Room, Teacher",5,0
+2H1A,History,Hist,No,,,,,"Timeslot, Room, Teacher",5,0
+2H1A,History,Hist,No,,,,,"Timeslot, Room, Teacher",5,0
+2H1A,History,Hist,No,,,,,"Timeslot, Room, Teacher",5,0
+2H1B,Geography,Geo,No,,,,,"Timeslot, Room, Teacher",5,0
+2H1B,History,Hist,No,,,,,"Timeslot, Room, Teacher",5,0
+2H1B,History,Hist,No,,,,,"Timeslot, Room, Teacher",5,0
+2H1B,History,Hist,No,,,,,"Timeslot, Room, Teacher",5,0
+2H1B,History,Hist,No,,,,,"Timeslot, Room, Teacher",5,0
+2H3A,Urdu Elective,Urdu El.,No,,,,,"Timeslot, Room, Teacher",4,0
+2H3A,Education,Edu,No,,,,,"Timeslot, Room, Teacher",4,0
+2H3A,Education,Edu,No,,,,,"Timeslot, Room, Teacher",4,0
+2H3A,Education,Edu,No,,,,,"Timeslot, Room, Teacher",4,0
+2H3A,Education,Edu,No,,,,,"Timeslot, Room, Teacher",4,0
+2H3B,Statistics,Stat,No,,,,,"Timeslot, Room, Teacher",6,0
+2H3B,Statistics,Stat,No,,,,,"Timeslot, Room, Teacher",6,0
+2H3B,Statistics,Stat,No,,,,,"Timeslot, Room, Teacher",6,0
+2H3B,Statistics,Stat,No,,,,,"Timeslot, Room, Teacher",6,0
+2H3B,Psychology,Psyc,No,,,,,"Timeslot, Room, Teacher",5,0
+2H3B,Psychology,Psyc,No,,,,,"Timeslot, Room, Teacher",5,0
+2H3B,Psychology,Psyc,No,,,,,"Timeslot, Room, Teacher",5,0
+2H3B,Psychology,Psyc,No,,,,,"Timeslot, Room, Teacher",5,0
+2H4A,History,Hist,No,,,,,"Timeslot, Room, Teacher",5,0
+2H4B,Physical Education,HPED,No,,,,,"Timeslot, Room, Teacher",4,0
+2H4B,Physical Education,HPED,No,,,,,"Timeslot, Room, Teacher",4,0
+2H4B,Physical Education,HPED,No,,,,,"Timeslot, Room, Teacher",4,0
+2H4B,Physical Education,HPED,No,,,,,"Timeslot, Room, Teacher",4,0
+2H7A,Persian,Per,No,,,,,"Timeslot, Room, Teacher",4,0
+2H7A,Persian,Per,No,,,,,"Timeslot, Room, Teacher",4,0
+2H7B,Sociology,Socl,No,,,,,"Timeslot, Room, Teacher",3,0
+2H7B,Sociology,Socl,No,,,,,"Timeslot, Room, Teacher",3,0
